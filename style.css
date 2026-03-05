@@ -1,0 +1,169 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:#f4f6f5;
+    color:#2d2d2d;
+    line-height:1.6;
+}
+
+h1,h2,h3{
+    font-weight:600;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+
+.hero{
+    background:#4e5b4b; 
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.overlay{
+    background:rgba(44, 58, 42, 0.85); 
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:2.8rem;
+    letter-spacing:2px;
+}
+
+.hero-content p{
+    margin:20px 0;
+    font-size:1.2rem;
+}
+
+.btn{
+    background:white;
+    color:#2c3a2a;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:4px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#ddd;
+}
+
+
+nav{
+    background:#2c3a2a;
+}
+
+.menu{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    padding:15px 0;
+}
+
+.menu li{
+    margin:0 15px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.menu a:hover{
+    text-decoration:underline;
+}
+
+
+main{
+    display:grid;
+    grid-template-columns: 3fr 1fr;
+    gap:30px;
+    margin:40px auto;
+}
+
+article, aside{
+    background:white;
+    padding:25px;
+    border-radius:6px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.05);
+}
+
+article img{
+    width:100%;
+    margin:15px 0;
+    border-radius:5px;
+}
+aside{
+    background:#eef2ed; 
+    padding:25px;
+    border-radius:8px;
+    border-left:6px solid #4e5b4b; 
+    box-shadow:0 2px 6px rgba(0,0,0,0.08);
+}
+
+aside h2{
+    color:#2f3e2e;
+    margin-bottom:15px;
+    font-size:1.6rem;
+}
+
+aside h3{
+    color:#4e5b4b;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+
+
+footer{
+    background:#2c3a2a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+aside ul{
+    padding-left:20px;
+}
+
+aside li{
+    margin-bottom:6px;
+}
+
+aside a{
+    color:#4e5b4b;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+aside a:hover{
+    text-decoration:underline;
+    color:#2f3e2e;
+}
+
+
+@media(max-width:768px){
+    main{
+        grid-template-columns:1fr;
+    }
+    .hero-content h1{
+        font-size:2rem;
+    }
+}
+
